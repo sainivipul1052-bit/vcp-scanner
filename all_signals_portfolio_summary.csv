@@ -1,2 +1,2 @@
 Last_Updated,Live_Start_Date,Market_Regime,Total_All_Signals_Closed,All_Signals_Win_Rate_%,All_Signals_Realized_PnL_Rs,All_Signals_Unrealized_PnL_Rs,All_Signals_Net_PnL_Rs,All_Signals_Active_Open,Extra_Only_Closed_Trades,Extra_Only_Win_Rate_%,Extra_Only_Realized_PnL_Rs,Extra_Only_Unrealized_PnL_Rs,Extra_Only_Net_PnL_Rs,Extra_Only_Active_Open
-2026-12-16,2026-10-16,WEAK (<20 SMA - Trail 10SMA),9,66.7,2570.39,6210.14,8780.53,7,4,50.0,-972.88,815.97,-156.91,3
+2026-12-16,2026-10-16,WEAK (<20 SMA - Trail 10SMA),8,62.5,2531.97,7014.06,9546.03,8,3,33.3,-1011.3,1706.29,694.99,4
